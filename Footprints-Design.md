@@ -10,8 +10,8 @@
 <img width="693" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/32bcc7a9-4c28-4249-ad51-4afa11b154a8">
 
 ### IPEX-4 Coaxial Connecter
-- E01-2G4M27D
-*[Document of E01-2G4M27D Module](https://atta.szlcsc.com/upload/public/pdf/source/20220330/D1F8CE2CB9E7BFF3BB2C4079325448CF.pdf)*
+- IPEX-4
+*[Document of IPEX-4 Module](https://atta.szlcsc.com/upload/public/pdf/source/20220330/D1F8CE2CB9E7BFF3BB2C4079325448CF.pdf)*
 
 <img width="538" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/5afd4b12-13fa-4608-923b-d6e07dd357c9">
 
