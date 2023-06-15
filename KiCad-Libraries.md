@@ -48,7 +48,7 @@
 
 <img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/38f8bc78-c764-45c8-9036-2868073c17cb">
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/1de46343-7669-4422-975d-fa7934a3cfd9">
+<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/8164765a-c730-46c8-8a74-623e18dfa7bd">
 
 <img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3abca69e-75de-4b13-83ab-3ca23954c8f4">
 
