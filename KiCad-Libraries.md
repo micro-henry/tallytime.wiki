@@ -45,7 +45,7 @@
 - HS96L03W2C03 *(With PCB)*
 [Document of HS96L03W2C03](https://github.com/radioclub/tallytime/files/11741946/C5248080_OLED._HS96L03W2C03_._.WJ372450.PDF)
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/38f8bc78-c764-45c8-9036-2868073c17cb">
+<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/6d14e94d-ae24-4ac4-a43d-478eeb2a642c">
 
 <img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3abca69e-75de-4b13-83ab-3ca23954c8f4">
 
