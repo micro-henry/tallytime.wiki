@@ -1,4 +1,7 @@
+### Block Diagram
 ![20230607 Block Diagram](https://github.com/radioclub/tallytime/assets/135286324/dc9856af-66df-4398-be62-99c952d493de)
 
+### Main Bus Diagram
 <img width="1157" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/ce94da14-a3d3-4451-9518-b8e01e59bc6f">
+
 [20230611 Main Bus Diagram.pdf](https://github.com/radioclub/tallytime/files/11751772/20230611.Main.Bus.Diagram.pdf)
