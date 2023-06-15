@@ -23,12 +23,12 @@
 - IPEX-4
 [Document of IPEX-4 Module](https://github.com/radioclub/tallytime/files/11741943/C2987683_RF._IPEX-4_._ZIISOR.RF.PDF)
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/5afd4b12-13fa-4608-923b-d6e07dd357c9">
+<img height="240" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/5afd4b12-13fa-4608-923b-d6e07dd357c9">
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/f4fa789a-0992-4a23-9c36-9f39ee347cc6">
+<img height="240" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/f4fa789a-0992-4a23-9c36-9f39ee347cc6">
 
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3752edad-77c3-4a9d-a2c1-3303fc83c054">
+<img height="240" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3752edad-77c3-4a9d-a2c1-3303fc83c054">
 
 
 ### OLED 0.96-inch
@@ -39,9 +39,9 @@
 
 <br />
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/995860a3-ed3f-4d3b-99a3-6abb559603b0">
+<img height="400" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/995860a3-ed3f-4d3b-99a3-6abb559603b0">
 
-<img height="400" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/f37c422a-7df4-4b9a-ae8a-4cf222d184af">
+<img width="400" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/f37c422a-7df4-4b9a-ae8a-4cf222d184af">
 
 - HS96L03W2C03 *(With PCB)*
 [Document of HS96L03W2C03](https://github.com/radioclub/tallytime/files/11741946/C5248080_OLED._HS96L03W2C03_._.WJ372450.PDF)
