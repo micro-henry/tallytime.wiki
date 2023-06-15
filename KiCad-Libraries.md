@@ -28,8 +28,7 @@
 <img height="240" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/f4fa789a-0992-4a23-9c36-9f39ee347cc6">
 
 
-<img height="240" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3752edad-77c3-4a9d-a2c1-3303fc83c054">
-
+<img height="240" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/02f82b37-984f-4de8-9f51-d3aef1e3253e">
 
 ### OLED 0.96-inch
 - N096-2864KSWEG01-H30 *(Only screen)*
@@ -48,9 +47,10 @@
 
 <img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/38f8bc78-c764-45c8-9036-2868073c17cb">
 
+<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3abca69e-75de-4b13-83ab-3ca23954c8f4">
+
 <img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/8164765a-c730-46c8-8a74-623e18dfa7bd">
 
-<img height="250" alt="image" src="https://github.com/radioclub/tallytime/assets/46810466/3abca69e-75de-4b13-83ab-3ca23954c8f4">
 
 ### Audio Module
 - AUDIO-SMD_PJ-342B-TX-SMT
