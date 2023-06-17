@@ -1,4 +1,12 @@
 ## Bus Diagram 
+### Demo Board Bus Diagram V2.1
+Update on 20230617
+1. Fix the connection error of 3.5-MIC input and 3.5-TC&Audio output
+2. Add insolation capacitor to MEMS mic analog output to prevent the bias voltage from cam
+
+![20230617 Bus Diagram for Demo Board V2 1](https://github.com/radioclub/tallytime/assets/135286324/2cbcc360-e9ec-4b77-a062-3dc774600cd7)
+[20230617 Bus Diagram for Demo Board V2.1.pdf](https://github.com/radioclub/tallytime/files/11778560/20230617.Bus.Diagram.for.Demo.Board.V2.1.pdf)
+
 ### Demo Board Bus Diagram V2.0
 Update on 20230617
 ![20230617 Bus Diagram for Demo Board v2](https://github.com/radioclub/tallytime/assets/135286324/c6f7cc5c-0542-431f-8c01-d2f66482491b)
